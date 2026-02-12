@@ -5,8 +5,7 @@ from db import create_table, insert_job
 def main():
     create_table()
 
-    TOTAL_PAGES = 2
-
+    TOTAL_PAGES = 221
     for page in range(1, TOTAL_PAGES + 1):
         print(f"[+] Page {page}")
         links = get_job_links(page)
